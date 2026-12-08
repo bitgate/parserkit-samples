@@ -21,6 +21,10 @@ Fictional documents for trying the [parserkit](https://parserkit.com) document p
 | [`1099-int-northfield-2026.pdf`](1099-int-northfield-2026.pdf) | 1099-INT, $1,842.37 interest |
 | [`1099-div-cascade-2026.pdf`](1099-div-cascade-2026.pdf) | 1099-DIV, $3,915.62 ordinary dividends |
 | [`k1-1065-saltmarsh-ridge-2026.pdf`](k1-1065-saltmarsh-ridge-2026.pdf) | Schedule K-1 (Form 1065), capital account $184,250 to $223,112 |
+| [`bill-of-lading-haiwen-outdoor.pdf`](bill-of-lading-haiwen-outdoor.pdf) | Ocean bill of lading, Ningbo to Long Beach, 3 containers with valid ISO 6346 numbers, 310 cartons, 13,210.10 kg |
+| [`purchase-order-kittery-point.pdf`](purchase-order-kittery-point.pdf) | US purchase order, 5 lines, freight and 5.5% sales tax, $8,245.91 total |
+| [`resume-marisol-quennell.pdf`](resume-marisol-quennell.pdf) | Resume, senior data engineer, 3 jobs |
+| [`count-sheet-cedar-hollow-scan.pdf`](count-sheet-cedar-hollow-scan.pdf) | Scanned stockroom count sheet, 20 items |
 
 ## Parse one
 
