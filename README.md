@@ -25,6 +25,25 @@ Fictional documents for trying the [parserkit](https://parserkit.com) document p
 | [`purchase-order-kittery-point.pdf`](purchase-order-kittery-point.pdf) | US purchase order, 5 lines, freight and 5.5% sales tax, $8,245.91 total |
 | [`resume-marisol-quennell.pdf`](resume-marisol-quennell.pdf) | Resume, senior data engineer, 3 jobs |
 | [`count-sheet-cedar-hollow-scan.pdf`](count-sheet-cedar-hollow-scan.pdf) | Scanned stockroom count sheet, 20 items |
+| [`utility-bill-electric-gas.pdf`](utility-bill-electric-gas.pdf) | Electric and gas bill, 2 meters, 7,240 kWh and 175 CCF, $1,243.08 due |
+| [`merchant-statement-juniper-pine.pdf`](merchant-statement-juniper-pine.pdf) | Card processing statement, 2 pages, 33 fee lines, $2,821.99 in fees on $122,181.87 of sales |
+| [`remittance-advice-cascadia-state.pdf`](remittance-advice-cascadia-state.pdf) | ACH remittance advice, 15 invoices, $192.03 in discounts, $44,633.29 paid |
+| [`checks-st-brendan.pdf`](checks-st-brendan.pdf) | Page of 3 checks with their stubs, handwriting font, $4,382.40 together |
+| [`royalty-statement-tunewell.pdf`](royalty-statement-tunewell.pdf) | Music distributor earnings, 58 lines by store, song and country, 243,409 units |
+| [`royalty-statement-larkspur-finch.pdf`](royalty-statement-larkspur-finch.pdf) | Author royalty statement, hardcover, paperback and ebook, $17,856.04 earned against an open advance |
+| [`1099-composite-halvorsen-pike-2025.pdf`](1099-composite-halvorsen-pike-2025.pdf) | Composite brokerage 1099, 5 pages, 45 sales with wash sales, 1099-DIV and 1099-INT |
+| [`tax-return-marlowe-1040-2025.pdf`](tax-return-marlowe-1040-2025.pdf) | Form 1040 for 2025 with Schedules 1, 2, C, E and SE, 13 pages |
+| [`w9-packet-ridgeline.pdf`](w9-packet-ridgeline.pdf) | 7 signed and unsigned W-9s in one PDF, 14 pages, one without a signature and one without its LLC tax code |
+| [`pay-stub-harborline.pdf`](pay-stub-harborline.pdf) | Biweekly earnings statement, $2,593.88 gross, 15 deductions, year to date columns |
+| [`timesheet-brightwater-staffing.pdf`](timesheet-brightwater-staffing.pdf) | Weekly staffing timesheet with clock times, 40 regular and 6.75 overtime hours, signed |
+| [`loss-run-aldergate.pdf`](loss-run-aldergate.pdf) | 5-year commercial loss run, 15 policy terms, 8 claims, $253,880 incurred |
+| [`auto-policy-tidewell.pdf`](auto-policy-tidewell.pdf) | Personal auto declarations page, 2 vehicles, 3 drivers, $1,681.55 for six months |
+| [`certificate-of-insurance-desert-peak.pdf`](certificate-of-insurance-desert-peak.pdf) | Certificate of liability insurance, 4 policies from 3 insurers, 12 limits |
+| [`rate-confirmation-blue-harbor.pdf`](rate-confirmation-blue-harbor.pdf) | Broker rate confirmation, reefer load with 3 stops and 1,187 miles, $3,450.51 |
+| [`fuel-receipts-delgado.pdf`](fuel-receipts-delgado.pdf) | 4 truck stop receipts from Texas, Oklahoma, Kansas and Nebraska, with DEF and reefer fuel |
+| [`fuel-card-statement-ironway.pdf`](fuel-card-statement-ironway.pdf) | Fleet card statement, 49 fuel purchases, 4,006.68 gallons, $14,998.13 |
+| [`commercial-invoice-ningbo-haiyue.pdf`](commercial-invoice-ningbo-haiyue.pdf) | Export invoice Ningbo to Columbus with HS codes, $42,734.66 less a 30% deposit |
+| [`packing-list-tamarack.pdf`](packing-list-tamarack.pdf) | Packing list, 293 cartons on 4 pallets, lots, net and gross weights |
 
 ## Parse one
 
