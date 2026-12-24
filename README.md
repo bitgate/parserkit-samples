@@ -44,6 +44,15 @@ Fictional documents for trying the [parserkit](https://parserkit.com) document p
 | [`fuel-card-statement-ironway.pdf`](fuel-card-statement-ironway.pdf) | Fleet card statement, 49 fuel purchases, 4,006.68 gallons, $14,998.13 |
 | [`commercial-invoice-ningbo-haiyue.pdf`](commercial-invoice-ningbo-haiyue.pdf) | Export invoice Ningbo to Columbus with HS codes, $42,734.66 less a 30% deposit |
 | [`packing-list-tamarack.pdf`](packing-list-tamarack.pdf) | Packing list, 293 cartons on 4 pallets, lots, net and gross weights |
+| [`wholesale-line-sheet-marlow-fenn.pdf`](wholesale-line-sheet-marlow-fenn.pdf) | Wholesale line sheet with pictures, 38 products, UPCs, wholesale and retail prices |
+| [`dealer-price-list-brandt-koll.pdf`](dealer-price-list-brandt-koll.pdf) | Dealer price list, 82 items with UPC, case pack, unit and case price |
+| [`menu-juniper-rye.pdf`](menu-juniper-rye.pdf) | Bistro menu, 61 prices in 10 sections, dietary marks and add-ons |
+| [`menu-copper-kettle-grill.pdf`](menu-copper-kettle-grill.pdf) | Grill menu, 99 prices in 14 sections, pizzas in three sizes, 10 add-ons |
+| [`safety-data-sheet-degreaser.pdf`](safety-data-sheet-degreaser.pdf) | Safety data sheet of an aerosol degreaser, 7 ingredients with CAS numbers, 14 exposure limits |
+| [`certificate-of-analysis-ascorbic-acid.pdf`](certificate-of-analysis-ascorbic-acid.pdf) | Certificate of analysis for ascorbic acid, 28 tests with methods and limits |
+| [`mill-test-report-tallgrass-plate.pdf`](mill-test-report-tallgrass-plate.pdf) | Mill test report for steel plate, 6 heats, 16 tensile and impact tests |
+| [`transcript-westbrook-university.pdf`](transcript-westbrook-university.pdf) | Unofficial university transcript, 42 courses, transfer credit, 3.661 GPA |
+| [`transcript-cedar-hollow-high-school.pdf`](transcript-cedar-hollow-high-school.pdf) | High school transcript, 30 courses, weighted and unweighted GPA, class rank |
 
 ## Parse one
 
