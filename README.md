@@ -70,6 +70,11 @@ Fictional documents for trying the [parserkit](https://parserkit.com) document p
 | [`danfe-moinho-sao-bento.pdf`](danfe-moinho-sao-bento.pdf) | Brazilian DANFE of an NF-e, 1 page: flour mill to bakery, 6 items, ICMS, 2 instalments |
 | [`fatura-costura-linha-viva.pdf`](fatura-costura-linha-viva.pdf) | Brazilian credit card bill, 2 pages: two cards, instalments, a purchase abroad with IOF |
 | [`trip-receipts-avery.pdf`](trip-receipts-avery.pdf) | 7 receipts of a business trip on 6 pages: e-ticket, two-page hotel folio, a dinner with a handwritten tip and three slips on one sheet, $958.05 and 543,70 € |
+| [`passport-utopia.jpg`](passport-utopia.jpg) | Phone photo of a passport of ICAO's made-up Utopia, with its machine readable zone, marked SPECIMEN |
+| [`guest-passports-utopia.pdf`](guest-passports-utopia.pdf) | Scan of 12 guest passports of Utopia, one a page, one of them expired and one without given names |
+| [`id-card-utopia.pdf`](id-card-utopia.pdf) | Front and back of an ID card of Utopia, 3-line machine readable zone |
+| [`driver-license-cascadia.pdf`](driver-license-cascadia.pdf) | Front and back of a driver license of a made-up state, with its PDF417 barcode |
+| [`driver-license-cascadia-back.jpg`](driver-license-cascadia-back.jpg) | Phone photo of the back of that license, the barcode side |
 
 ## Parse one
 
