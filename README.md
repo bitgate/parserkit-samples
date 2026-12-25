@@ -92,6 +92,13 @@ Fictional documents for trying the [parserkit](https://parserkit.com) document p
 | [`delivery-cascade-ridge.pdf`](delivery-cascade-ridge.pdf) | A lumber yard's delivery ticket, 1 page: 9 items by weight, two of them partly on backorder |
 | [`grant-deed.pdf`](grant-deed.pdf) | California grant deed with the recorder's stamp, documentary transfer tax and a lot and tract description, invented parties |
 | [`warranty-deed.pdf`](warranty-deed.pdf) | Texas general warranty deed with vendor's lien, a mineral reservation and a metes and bounds description over two pages, invented parties |
+| [`statement-marrowstone.csv`](statement-marrowstone.csv) | CSV export of a US checking account, 22 transactions with running balances, newest first, $8,444.72 at the end |
+| [`statement-marrowstone.ofx`](statement-marrowstone.ofx) | The same month as an OFX file |
+| [`statement-marrowstone.qbo`](statement-marrowstone.qbo) | The same month as a QBO file for QuickBooks |
+| [`card-wrenfield.qfx`](card-wrenfield.qfx) | QFX file of a US credit card for Quicken, 14 transactions, $740.36 owed |
+| [`statement-grachtlicht.sta`](statement-grachtlicht.sta) | Dutch MT940 file, 12 bookings, 14.862,37 € to 13.056,82 € |
+| [`statement-harkenbrook.xml`](statement-harkenbrook.xml) | German CAMT.053 file, 9 payments in 7 bookings, 21.407,88 € to 17.558,92 € |
+| [`statement-palisade.bai2`](statement-palisade.bai2) | BAI2 file of a US company, 11 transactions on 2 accounts in one day |
 
 ## Parse one
 
