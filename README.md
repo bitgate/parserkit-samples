@@ -24,6 +24,7 @@ Fictional documents for trying the [parserkit](https://parserkit.com) document p
 | [`bill-of-lading-haiwen-outdoor.pdf`](bill-of-lading-haiwen-outdoor.pdf) | Ocean bill of lading, Ningbo to Long Beach, 3 containers with valid ISO 6346 numbers, 310 cartons, 13,210.10 kg |
 | [`purchase-order-kittery-point.pdf`](purchase-order-kittery-point.pdf) | US purchase order, 5 lines, freight and 5.5% sales tax, $8,245.91 total |
 | [`resume-marisol-quennell.pdf`](resume-marisol-quennell.pdf) | Resume, senior data engineer, 3 jobs |
+| [`resume-okafor.pdf`](resume-okafor.pdf) | Resume, restaurant operations manager, 2 pages, 3 jobs, military service and volunteer work, with a name, address, phone, email and link to take out |
 | [`count-sheet-cedar-hollow-scan.pdf`](count-sheet-cedar-hollow-scan.pdf) | Scanned stockroom count sheet, 20 items |
 | [`utility-bill-electric-gas.pdf`](utility-bill-electric-gas.pdf) | Electric and gas bill, 2 meters, 7,240 kWh and 175 CCF, $1,243.08 due |
 | [`merchant-statement-juniper-pine.pdf`](merchant-statement-juniper-pine.pdf) | Card processing statement, 2 pages, 33 fee lines, $2,821.99 in fees on $122,181.87 of sales |
