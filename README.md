@@ -84,6 +84,10 @@ Fictional documents for trying the [parserkit](https://parserkit.com) document p
 | [`estimate-okonkwo.pdf`](estimate-okonkwo.pdf) | A contractor's water damage estimate, 5 pages, one line item list by room |
 | [`faktura-kosodrzewina.pdf`](faktura-kosodrzewina.pdf) | Polish VAT invoice with a VAT table, split payment note and KSeF number (made up) |
 | [`scan-0042.pdf`](scan-0042.pdf) | A pile of mail scanned in one go, 6 pages: an invoice, a bank statement, a certificate of insurance, a pay stub and a utility bill |
+| [`invoice-wattle-grove.pdf`](invoice-wattle-grove.pdf) | Australian tax invoice, 3 lines and freight with 10% GST, a BPAY biller code, $956.45 |
+| [`invoice-thornbury.pdf`](invoice-thornbury.pdf) | UK supplier invoice with VAT at 20%, 5% and 0%, 5 lines and carriage, £828.28 |
+| [`factura-albufera.pdf`](factura-albufera.pdf) | Spanish supplier invoice with IVA at 21%, 10% and 4%, 455,25 € |
+| [`rechnung-hansen.pdf`](rechnung-hansen.pdf) | German supplier invoice with 19% and 7% VAT, IBAN and customer number, 929,31 € |
 
 ## Parse one
 
