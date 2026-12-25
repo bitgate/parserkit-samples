@@ -66,6 +66,7 @@ Fictional documents for trying the [parserkit](https://parserkit.com) document p
 | [`extrait-menuiserie-lambert.pdf`](extrait-menuiserie-lambert.pdf) | Belgian statement in French, 16 bookings with structured references, 6.318,45 € to 5.169,83 € |
 | [`extrato-serra-azul.pdf`](extrato-serra-azul.pdf) | Brazilian business statement, 43 transactions with Pix and card sales, R$ 26.402,37 to R$ 33.967,55 |
 | [`extracto-talleres-olmedo.pdf`](extracto-talleres-olmedo.pdf) | Spanish business statement, 22 transactions, 11.908,74 € to 10.584,16 € |
+| [`statements-juniper-rye.pdf`](statements-juniper-rye.pdf) | Three monthly statements of a restaurant in one PDF, 14 pages, 141 deposits, two merchant cash advances being paid off |
 
 ## Parse one
 
