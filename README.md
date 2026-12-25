@@ -90,6 +90,8 @@ Fictional documents for trying the [parserkit](https://parserkit.com) document p
 | [`rechnung-hansen.pdf`](rechnung-hansen.pdf) | German supplier invoice with 19% and 7% VAT, IBAN and customer number, 929,31 € |
 | [`delivery-harbor-vale.pdf`](delivery-harbor-vale.pdf) | A food distributor's delivery ticket, 2 pages: 26 items, one crossed out quantity, notes for a short and a refused item, signed |
 | [`delivery-cascade-ridge.pdf`](delivery-cascade-ridge.pdf) | A lumber yard's delivery ticket, 1 page: 9 items by weight, two of them partly on backorder |
+| [`grant-deed.pdf`](grant-deed.pdf) | California grant deed with the recorder's stamp, documentary transfer tax and a lot and tract description, invented parties |
+| [`warranty-deed.pdf`](warranty-deed.pdf) | Texas general warranty deed with vendor's lien, a mineral reservation and a metes and bounds description over two pages, invented parties |
 
 ## Parse one
 
