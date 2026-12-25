@@ -82,6 +82,7 @@ Fictional documents for trying the [parserkit](https://parserkit.com) document p
 | [`estimate-herrera.pdf`](estimate-herrera.pdf) | An insurer's Xactimate style final draft after hail, 14 pages with depreciation, O&P and recaps |
 | [`estimate-okonkwo.pdf`](estimate-okonkwo.pdf) | A contractor's water damage estimate, 5 pages, one line item list by room |
 | [`faktura-kosodrzewina.pdf`](faktura-kosodrzewina.pdf) | Polish VAT invoice with a VAT table, split payment note and KSeF number (made up) |
+| [`scan-0042.pdf`](scan-0042.pdf) | A pile of mail scanned in one go, 6 pages: an invoice, a bank statement, a certificate of insurance, a pay stub and a utility bill |
 
 ## Parse one
 
