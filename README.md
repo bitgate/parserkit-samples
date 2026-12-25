@@ -59,6 +59,13 @@ Fictional documents for trying the [parserkit](https://parserkit.com) document p
 | [`pay-application-cascade-ridge.pdf`](pay-application-cascade-ridge.pdf) | Pay application 7 with its 39-line schedule of values, $767,691.23 due |
 | [`phone-bill-plum.pdf`](phone-bill-plum.pdf) | Mobile bill for a business with 6 voice lines, $479.94 |
 | [`phone-bill-tidewell.pdf`](phone-bill-tidewell.pdf) | Hosted phone and internet bill, a late charge and an unpaid balance, $1,074.23 |
+| [`customs-entry-7501.pdf`](customs-entry-7501.pdf) | CBP Form 7501 of a courier entry from China, 8 tariff rows, $5,534.80 duty, $2,526.00 of it IEEPA |
+| [`releve-atelier-morvan.pdf`](releve-atelier-morvan.pdf) | French business statement, 34 transactions, 12 846,19 € to 29 023,95 €, with RIB and IBAN |
+| [`wyciag-pracownia-jesion.pdf`](wyciag-pracownia-jesion.pdf) | Polish business statement, 28 transactions, 18 473,05 zł to 26 983,25 zł |
+| [`rekeninguittreksel-de-zeemeeuw.pdf`](rekeninguittreksel-de-zeemeeuw.pdf) | Belgian statement in Dutch, 22 bookings with structured references, 8.042,61 € to 5.027,42 € |
+| [`extrait-menuiserie-lambert.pdf`](extrait-menuiserie-lambert.pdf) | Belgian statement in French, 16 bookings with structured references, 6.318,45 € to 5.169,83 € |
+| [`extrato-serra-azul.pdf`](extrato-serra-azul.pdf) | Brazilian business statement, 43 transactions with Pix and card sales, R$ 26.402,37 to R$ 33.967,55 |
+| [`extracto-talleres-olmedo.pdf`](extracto-talleres-olmedo.pdf) | Spanish business statement, 22 transactions, 11.908,74 € to 10.584,16 € |
 
 ## Parse one
 
