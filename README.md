@@ -53,6 +53,12 @@ Fictional documents for trying the [parserkit](https://parserkit.com) document p
 | [`mill-test-report-tallgrass-plate.pdf`](mill-test-report-tallgrass-plate.pdf) | Mill test report for steel plate, 6 heats, 16 tensile and impact tests |
 | [`transcript-westbrook-university.pdf`](transcript-westbrook-university.pdf) | Unofficial university transcript, 42 courses, transfer credit, 3.661 GPA |
 | [`transcript-cedar-hollow-high-school.pdf`](transcript-cedar-hollow-high-school.pdf) | High school transcript, 30 courses, weighted and unweighted GPA, class rank |
+| [`closing-disclosure-larkspur.pdf`](closing-disclosure-larkspur.pdf) | Closing Disclosure for a $462,500 home purchase, 5 pages, buyer and seller sides |
+| [`alta-statement-harborline.pdf`](alta-statement-harborline.pdf) | Combined ALTA settlement statement, $1,285,000 sale, debits and credits for both sides |
+| [`lease-halcyon.pdf`](lease-halcyon.pdf) | Office lease, 15 pages, 6 rent steps over 63 months, options and exhibits |
+| [`pay-application-cascade-ridge.pdf`](pay-application-cascade-ridge.pdf) | Pay application 7 with its 39-line schedule of values, $767,691.23 due |
+| [`phone-bill-plum.pdf`](phone-bill-plum.pdf) | Mobile bill for a business with 6 voice lines, $479.94 |
+| [`phone-bill-tidewell.pdf`](phone-bill-tidewell.pdf) | Hosted phone and internet bill, a late charge and an unpaid balance, $1,074.23 |
 
 ## Parse one
 
