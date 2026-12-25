@@ -81,6 +81,7 @@ Fictional documents for trying the [parserkit](https://parserkit.com) document p
 | [`statements-whitaker-2025.pdf`](statements-whitaker-2025.pdf) | A rideshare driver's 12 bank statements of 2025 in one PDF, 24 pages, 602 transactions |
 | [`estimate-herrera.pdf`](estimate-herrera.pdf) | An insurer's Xactimate style final draft after hail, 14 pages with depreciation, O&P and recaps |
 | [`estimate-okonkwo.pdf`](estimate-okonkwo.pdf) | A contractor's water damage estimate, 5 pages, one line item list by room |
+| [`faktura-kosodrzewina.pdf`](faktura-kosodrzewina.pdf) | Polish VAT invoice with a VAT table, split payment note and KSeF number (made up) |
 
 ## Parse one
 
