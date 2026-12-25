@@ -78,6 +78,9 @@ Fictional documents for trying the [parserkit](https://parserkit.com) document p
 | [`match-ridgeline.zip`](match-ridgeline.zip) | 22 PDFs of a building supplier and a contractor: 6 purchase orders, 8 delivery tickets (one a signed scan), 7 invoices and a credit memo, $4,206.51 billed too much |
 | [`price-check-ridgeline.zip`](price-check-ridgeline.zip) | 3 of those purchase orders with their 3 invoices: one line at a higher price and freight the order includes, $231.40 billed too much |
 | [`duplicates-larkspur-dental.zip`](duplicates-larkspur-dental.zip) | 11 invoices and a credit note of a dental group, 12 PDFs: 2 invoices sent twice, $1,124.40, next to monthly invoices that only look alike |
+| [`statements-whitaker-2025.pdf`](statements-whitaker-2025.pdf) | A rideshare driver's 12 bank statements of 2025 in one PDF, 24 pages, 602 transactions |
+| [`estimate-herrera.pdf`](estimate-herrera.pdf) | An insurer's Xactimate style final draft after hail, 14 pages with depreciation, O&P and recaps |
+| [`estimate-okonkwo.pdf`](estimate-okonkwo.pdf) | A contractor's water damage estimate, 5 pages, one line item list by room |
 
 ## Parse one
 
