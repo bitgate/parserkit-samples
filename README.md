@@ -69,6 +69,7 @@ Fictional documents for trying the [parserkit](https://parserkit.com) document p
 | [`statements-juniper-rye.pdf`](statements-juniper-rye.pdf) | Three monthly statements of a restaurant in one PDF, 14 pages, 141 deposits, two merchant cash advances being paid off |
 | [`danfe-moinho-sao-bento.pdf`](danfe-moinho-sao-bento.pdf) | Brazilian DANFE of an NF-e, 1 page: flour mill to bakery, 6 items, ICMS, 2 instalments |
 | [`fatura-costura-linha-viva.pdf`](fatura-costura-linha-viva.pdf) | Brazilian credit card bill, 2 pages: two cards, instalments, a purchase abroad with IOF |
+| [`trip-receipts-avery.pdf`](trip-receipts-avery.pdf) | 7 receipts of a business trip on 6 pages: e-ticket, two-page hotel folio, a dinner with a handwritten tip and three slips on one sheet, $958.05 and 543,70 € |
 
 ## Parse one
 
