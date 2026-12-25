@@ -88,6 +88,8 @@ Fictional documents for trying the [parserkit](https://parserkit.com) document p
 | [`invoice-thornbury.pdf`](invoice-thornbury.pdf) | UK supplier invoice with VAT at 20%, 5% and 0%, 5 lines and carriage, £828.28 |
 | [`factura-albufera.pdf`](factura-albufera.pdf) | Spanish supplier invoice with IVA at 21%, 10% and 4%, 455,25 € |
 | [`rechnung-hansen.pdf`](rechnung-hansen.pdf) | German supplier invoice with 19% and 7% VAT, IBAN and customer number, 929,31 € |
+| [`delivery-harbor-vale.pdf`](delivery-harbor-vale.pdf) | A food distributor's delivery ticket, 2 pages: 26 items, one crossed out quantity, notes for a short and a refused item, signed |
+| [`delivery-cascade-ridge.pdf`](delivery-cascade-ridge.pdf) | A lumber yard's delivery ticket, 1 page: 9 items by weight, two of them partly on backorder |
 
 ## Parse one
 
