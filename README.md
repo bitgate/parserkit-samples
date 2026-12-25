@@ -75,6 +75,9 @@ Fictional documents for trying the [parserkit](https://parserkit.com) document p
 | [`id-card-utopia.pdf`](id-card-utopia.pdf) | Front and back of an ID card of Utopia, 3-line machine readable zone |
 | [`driver-license-cascadia.pdf`](driver-license-cascadia.pdf) | Front and back of a driver license of a made-up state, with its PDF417 barcode |
 | [`driver-license-cascadia-back.jpg`](driver-license-cascadia-back.jpg) | Phone photo of the back of that license, the barcode side |
+| [`match-ridgeline.zip`](match-ridgeline.zip) | 22 PDFs of a building supplier and a contractor: 6 purchase orders, 8 delivery tickets (one a signed scan), 7 invoices and a credit memo, $4,206.51 billed too much |
+| [`price-check-ridgeline.zip`](price-check-ridgeline.zip) | 3 of those purchase orders with their 3 invoices: one line at a higher price and freight the order includes, $231.40 billed too much |
+| [`duplicates-larkspur-dental.zip`](duplicates-larkspur-dental.zip) | 11 invoices and a credit note of a dental group, 12 PDFs: 2 invoices sent twice, $1,124.40, next to monthly invoices that only look alike |
 
 ## Parse one
 
